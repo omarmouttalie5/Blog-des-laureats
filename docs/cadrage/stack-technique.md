@@ -2,131 +2,70 @@
 
 **Technology Choices and Justification**
 
----
-
-## 1. Requirements Analysis
-
-The Alumni Blog must meet several technical requirements:
+## 1. Requirements
 
 - **Performance:** Fast page loading.
-- **Modularity:** Organized and easy-to-maintain code.
+- **Modularity:** Organized and maintainable code.
 - **Security:** Protection of data and users.
-- **Responsive design:** Adaptation to different screen sizes.
-- **Mobility:** Reading articles from a smartphone.
-
----
+- **Responsive design:** Compatibility with different screens.
+- **Mobility:** Reading articles on smartphones.
 
 ## 2. Backend — Laravel
 
-We chose Laravel as our backend framework.
+Laravel was chosen as the backend framework.
 
-- **MVC** architecture to organize the code.
-- **Eloquent ORM** to manage the database.
-- **Blade** to build dynamic views.
-- Protection against common attacks.
-- Middleware to handle authentication and access control.
-
-Laravel enables the development of a robust, secure, and scalable application.
-
----
+- MVC organizes the application code.
+- Eloquent ORM manages database relationships.
+- Blade builds dynamic views.
+- Middleware controls authentication and access.
+- Laravel supports secure and scalable development.
+- Laravel follows industry-standard development practices.
+- Protected routes restrict unauthorized actions.
 
 ## 3. Database — MySQL
 
-MySQL is our relational database management system.
+MySQL stores the application data.
 
-- Data organized into tables.
-- Relationships between users, articles, and categories.
-- Data integrity.
-- Reliable transactions backed by ACID properties.
-- Seamless compatibility with Laravel via PDO and Eloquent.
+- Data is organized into relational tables.
+- Relationships connect users, articles, and categories.
+- Constraints protect data integrity.
+- PDO and Eloquent ensure Laravel integration.
+- Transactions help maintain reliable operations.
 
-It allows data to be stored and managed in a structured way.
+## 4. Frontend — Tailwind CSS and Preline UI
 
----
-
-## 4. Frontend — Tailwind CSS & Preline UI
-
-### Tailwind CSS
-- Utility classes to rapidly style pages.
-- Consistent and customizable design.
-- Adaptation to different screen formats.
-
-### Preline UI
-- Ready-to-use UI components.
-- Time-saving during development.
-- Modern and accessible interfaces.
-
-These tools make it easy to build a responsive interface.
-
----
+- Tailwind CSS provides rapid, responsive, and consistent styling.
+- Preline UI supplies accessible components and saves development time.
+- Utility classes simplify layout and spacing.
 
 ## 5. Interactivity — Alpine.js
 
-Alpine.js allows adding interactions directly inside the HTML.
+- Alpine.js manages menus and dynamic HTML elements.
+- It integrates naturally with Blade.
+- It avoids the complexity of a full frontend framework.
+- Small JavaScript behaviors remain easy to maintain.
 
-- Handling menus and buttons.
-- Dynamic interactions.
-- Lightweight JavaScript code.
-- Natural integration with Blade.
+## 6. Mobile — NativePHP
 
-It avoids using a complex frontend framework for simple needs.
+- NativePHP creates Android applications from Laravel and PHP.
+- It reuses Laravel models and business logic.
+- Students can read articles on smartphones.
+- It reduces the need for separate backend projects.
 
----
+## 7. Quality — TDD
 
-## 6. Mobile Application — NativePHP
+- PHPUnit or Pest handles unit and feature tests.
+- Tests detect bugs early and protect existing features.
+- Tests verify behavior after code changes.
 
-NativePHP makes it possible to build a mobile application from the PHP and Laravel ecosystem.
+## 8. Environment
 
-- Building an Android application.
-- Reusing Laravel business logic.
-- Reusing existing models, controllers, and views where compatible.
-- Reading articles from a smartphone.
-
-It avoids maintaining two completely separate projects, such as Laravel and Flutter.
-
----
-
-## 7. Quality & Testing — TDD
-
-We follow a TDD (Test-Driven Development) approach.
-
-- Writing tests before or during development.
-- Unit tests for individual components.
-- Feature tests for application functionality.
-- Verification on every code change.
-
-**Tools:** PHPUnit / Pest.
-
-This method catches bugs earlier and keeps the codebase reliable.
-
----
-
-## 8. Development Environment
-
-Our environment relies on the following tools:
-
-- **Windows** — operating system.
-- **PowerShell** — development terminal.
-- **Composer** — PHP dependency manager.
-- **Node.js / npm** — frontend tooling manager.
-- **Android Studio** — Android SDK and emulator.
-- **Git** — version control.
-
-An AI agent is used as a copilot to assist with research, debugging, and testing, while keeping the developer accountable for the code.
-
----
+- Windows, PowerShell, Composer, Node.js, npm, Git, and Android Studio.
+- An AI copilot assists with research and debugging.
+- Android Studio provides the SDK and emulator.
+- Git enables version control and team collaboration.
 
 ## Conclusion
 
-This tech stack meets all the requirements of the Alumni Blog.
-
-It provides:
-
-- An organized architecture.
-- A reliable database.
-- A responsive interface.
-- Lightweight interactions.
-- A mobile solution.
-- A codebase that is easier to maintain and scale.
-
-**The goal:** Build a cohesive, accessible, and scalable application across both web and mobile.
+This stack provides a secure, modular, responsive, and scalable web and mobile application.
+The developer retains responsibility for code quality and final validation.
