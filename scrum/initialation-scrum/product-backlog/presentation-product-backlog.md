@@ -16,6 +16,7 @@ style: |
     margin-bottom: 0.3em;
   }
   h2 {
+  
     color: #be95c4;
     font-size: 1.55em;
     border-bottom: 2px solid rgba(190, 149, 196, 0.35);
